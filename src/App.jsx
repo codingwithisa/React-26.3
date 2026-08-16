@@ -1,10 +1,11 @@
 import { useState } from "react";
-import TodoForm from "./TodoForm.jsx";
-import TodoList from "./TodoList.jsx";
+import TodoForm from "./features/TodoForm.jsx";
+import TodoList from "./features/TodoList/TodoList.jsx";
 import "./App.css";
 
 function App() {
   const [todoList, setTodoList] = useState([]);
+
   function addTodo(todoTitle) {
     const newTodo = {
       id: Date.now(),
