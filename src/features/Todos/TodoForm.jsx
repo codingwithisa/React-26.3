@@ -1,5 +1,5 @@
 import { useRef, useState } from "react";
-import TextInputWithLabel from "../shared/TextInputWithLabel.jsx";
+import TextInputWithLabel from "../../shared/TextInputWithLabel.jsx";
 
 function TodoForm({ onAddTodo }) {
   const inputRef = useRef();
