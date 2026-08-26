@@ -33,6 +33,7 @@ function TodosPage({ token }) {
 
         const data = await response.json();
         setTodoList(data.tasks);
+        setError("");
       } catch (error) {
         setError(error.message);
       } finally {
@@ -73,7 +74,6 @@ function TodosPage({ token }) {
       }
 
       const data = await response.json();
-
       setTodoList((previous) =>
         previous.map((todo) => (todo.id === newTodo.id ? data : todo)),
       );

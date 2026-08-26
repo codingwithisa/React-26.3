@@ -8,7 +8,7 @@ function Logon({ onSetEmail, onSetToken }) {
 
   async function handleSubmit(event) {
     event.preventDefault();
-
+    setAuthError("");
     setIsLoggingOn(true);
 
     try {
