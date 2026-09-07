@@ -1,14 +1,22 @@
-import TodoForm from "./TodoForm.jsx";
-import TodoList from "./TodoList.jsx";
+import { useState } from "react";
+import TodosPage from "./features/Todos/TodosPage.jsx";
+import Logon from "./features/Logon.jsx";
+import Header from "./shared/Header.jsx";
 import "./App.css";
 
 function App() {
+  const [email, setEmail] = useState("");
+  const [token, setToken] = useState("");
   return (
-    <div>
-      <h1>Todo List</h1>
-      <TodoForm />
-      <TodoList />
-    </div>
+    <>
+      <Header token={token} onSetToken={setToken} onSetEmail={setEmail} />
+
+      {token ? (
+        <TodosPage token={token} />
+      ) : (
+        <Logon onSetEmail={setEmail} onSetToken={setToken} />
+      )}
+    </>
   );
 }
 
