@@ -25,9 +25,9 @@ function TodosPage({ token }) {
 
       try {
         const paramsObject = {
-          limit: "100",
           sortBy,
           sortDirection,
+          limit: 100,
         };
 
         if (debouncedFilterTerm) {
